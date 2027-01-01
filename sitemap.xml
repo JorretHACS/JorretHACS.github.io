@@ -14,4 +14,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://inertix.nl/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://inertix.nl/en/"/>
   </url>
+  <url>
+    <loc>https://inertix.nl/inertix-in-huis/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://inertix.nl/inertix-in-huis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://inertix.nl/en/inertix-at-home/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://inertix.nl/en/inertix-at-home/"/>
+  </url>
+  <url>
+    <loc>https://inertix.nl/en/inertix-at-home/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://inertix.nl/inertix-in-huis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://inertix.nl/en/inertix-at-home/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://inertix.nl/en/inertix-at-home/"/>
+  </url>
 </urlset>
